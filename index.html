@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 250px;
+            width: 200px;
+            border: 2px solid black;
+            text-align: center;
+            padding-top: 20px;
+            margin: 20px;
+        }
+         button {
+      margin: 5px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+    #output {
+      border: 1px solid black;
+      margin: 10px 0;
+      padding: 5px;
+      min-height: 50px;
+      background: #f0f0f0;
+    }
+    </style>
+</head>
+ <body>
+  <button onclick="window.location.href='p1.html'">Go to Another Page</button>
+
+    <div>
+        <p>para 1</p>
+        <p> para 2</p>
+    </div>
+    <h1 id="title">Hello!</h1>
+    <p id="demo"></p>
+    <button onclick="sayHello()">Click Me</button>
+
+<script>
+  function sayHello() {
+    alert("Hello!");
+  }
+</script>
+
+<p id="hoverMe">Hover over me!</p>
+<form onsubmit="return validateForm()">
+  <input type="text" id="name"  placeholder="Enter your name"/>
+  <button type="submit">Submit</button>
+</form>
+
+  <!-- Output area -->
+  <div id="output"></div>
+  
+<script>
+  const p = document.getElementById("hoverMe");
+  p.addEventListener("mouseover", () => {
+    p.style.color = "red";
+  });
+  p.addEventListener("mouseout", () => {
+    p.style.color = "black";
+  });
+</script>
+    <p>Welcome to DOM.</p>
+    <script>
+        document.getElementById("title").innerHTML="Hiii Guyyss"
+        document.body.style.backgroundColor="#E6E6FA"; //lavender code
+ document.getElementById("demo").innerHTML = "Current Time: " + new Date().getFullYear();
+document.write(Date());
+let btn = document.createElement("button");
+btn.innerText = "click me!";
+btn.style.backgroundColor = "red";
+btn.style.color = "white";
+
+let adbtn = document.querySelector("div");
+adbtn.prepend(btn);
+
+let div = document.querySelector("div");
+div.onmouseover = () => {
+   div.style.backgroundColor = "red";
+   div.innerText="this is how it works";
+   
+};
+div.onfocus = () => div.style.border = "2px solid green";
+div.onblur = () => div.style.border = "none";
+div.onmouseout = () => {
+   div.style.backgroundColor = "white";
+
+
+};
+
+    </script>
+    <script src="p1.js"></script>
+  </body>
+</html>
