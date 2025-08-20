@@ -12,7 +12,7 @@ This project demonstrates **DOM manipulation** and **JavaScript event handling**
 
 ## Files
 - `index.html` → Main page with form, hover, and dynamic elements  
-- `p1.html` → Event listener and theme toggle demo  
+- `p1.html` → Event listener and theme toggle demo 
 - `p1.js` → Shared JavaScript file handling all logic  
 
 ## Usage
